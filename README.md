@@ -80,6 +80,8 @@ Kubernetes clusters it runs on. I have taken part in 30+ projects and led
       <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux" title="Linux" />
       <img src="https://skillicons.dev/icons?i=prometheus" height="40" alt="Prometheus" title="Prometheus" />
       <img src="https://skillicons.dev/icons?i=grafana" height="40" alt="Grafana" title="Grafana" />
+      <br />
+      <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" title="Argo CD" />
     </td>
   </tr>
 </table>
