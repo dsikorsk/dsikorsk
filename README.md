@@ -51,6 +51,8 @@ Kubernetes clusters it runs on. I have taken part in 30+ projects and led
       <img src="https://img.shields.io/badge/Apache%20ActiveMQ-D22128?style=for-the-badge" alt="Apache ActiveMQ" title="Apache ActiveMQ" />
       <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS" title="NATS" />
       <img src="https://img.shields.io/badge/MS%20SQL-CC2927?style=for-the-badge" alt="MS SQL" title="MS SQL" />
+      <img src="https://img.shields.io/badge/QuestDB-D14671?style=for-the-badge" alt="QuestDB" title="QuestDB" />
+      <img src="https://img.shields.io/badge/Dagster-4F43DD?style=for-the-badge" alt="Dagster" title="Dagster" />
     </td>
   </tr>
   <tr>
