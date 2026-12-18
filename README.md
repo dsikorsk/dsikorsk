@@ -3,7 +3,7 @@
 Full-stack developer at IT-Touch since 2022. I build backend systems for
 clients in media, banking and fintech, from the application code down to the
 Kubernetes clusters it runs on. I have taken part in 30+ projects and led
-10+ of them.
+10+ of them. Based in Toruń, Poland.
 
 #### What I work on
 
